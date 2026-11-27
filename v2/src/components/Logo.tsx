@@ -18,14 +18,16 @@ export function Logo({
   className?: string;
   priority?: boolean;
 }) {
+  // Only the stacked lockup and the avatar exist as SVG; the horizontal one is still artwork.
   const stacked = layout === "stacked";
+  const ext = stacked ? "svg" : "png";
 
   return (
     <Image
-      src={asset(`/brand/krevon-logo${stacked ? "-stacked" : ""}-on-${on}.png`)}
+      src={asset(`/brand/krevon-logo${stacked ? "-stacked" : ""}-on-${on}.${ext}`)}
       alt={site.name}
-      width={stacked ? 1018 : 1292}
-      height={stacked ? 786 : 381}
+      width={stacked ? 244 : 1292}
+      height={stacked ? 188 : 381}
       priority={priority}
       className={`w-auto ${className}`}
     />
