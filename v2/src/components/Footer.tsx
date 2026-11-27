@@ -9,7 +9,7 @@ export function Footer() {
       <div className="shell flex flex-col gap-12 py-14 md:flex-row md:items-end md:justify-between md:py-20">
         <div className="flex flex-col gap-6">
           <Link href="/" aria-label={`${site.name}, home`} className="w-fit">
-            <Logo on="black" className="h-20" />
+            <Logo on="black" layout="stacked" className="h-28 md:h-32" />
           </Link>
           <p className="display text-3xl text-green">{site.line}</p>
         </div>

@@ -91,7 +91,7 @@ export function SiteNav() {
       >
         <div className="shell flex h-18 items-center justify-between md:h-22">
           <Link href="/" aria-label={`${site.name}, home`} onClick={() => setOpen(false)}>
-            <Logo on="black" priority className="h-11 md:h-13" />
+            <Logo on="black" priority className="h-9 md:h-11" />
           </Link>
 
           <nav aria-label="Primary" className="hidden items-center gap-9 md:flex">

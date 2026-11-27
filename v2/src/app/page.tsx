@@ -27,7 +27,7 @@ const jsonLd = {
   description: site.description,
   url: `${site.url}/`,
   email: site.email,
-  logo: `${site.url}/brand/krevon-avatar.svg`,
+  logo: `${site.url}/brand/krevon-avatar.png`,
   image: `${site.url}/og.png`,
   address: [
     { "@type": "PostalAddress", addressLocality: "Indore", addressCountry: "IN" },

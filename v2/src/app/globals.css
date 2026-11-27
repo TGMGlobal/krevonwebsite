@@ -5,7 +5,7 @@
      Softer text and hairlines are opacity tints of them (e.g. text-cream/70). */
   --color-*: initial;
   --color-black: #000000;
-  --color-green: #39d753;
+  --color-green: #5bbb52; /* taken from the logo artwork */
   --color-cream: #eee2d4;
   --color-offwhite: #f9f9f9;
 

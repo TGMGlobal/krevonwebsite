@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     images: [ogImage.url],
   },
   icons: {
-    icon: asset("/brand/krevon-avatar.svg"),
+    icon: asset("/brand/krevon-avatar.png"),
   },
   // Preview builds (GitHub Pages) are kept out of search engines.
   robots: {
