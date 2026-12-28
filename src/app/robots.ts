@@ -5,6 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: "/v2",
     },
     sitemap: "https://krevonstudio.com/sitemap.xml",
   };

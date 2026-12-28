@@ -1,0 +1,67 @@
+/*
+ * Krevon v2 sandbox tokens: "Grain and neon".
+ * Scoped to [data-krevon="v2"] so nothing here can reach the live site.
+ * Values come from the Krevon website brief (28 Dec 2026).
+ */
+
+[data-krevon="v2"] {
+  /* Surface */
+  --kv-black: #000000;
+  --kv-black-deck: #0a0a0a;
+  --kv-card: #161616;
+  --kv-cream: #eee2d4;
+
+  /* Accent */
+  --kv-green: #39d753;
+
+  /* Text */
+  --kv-offwhite: #f9f9f9;
+  --kv-grey: #cfcfcf;
+  --kv-grey-dim: #8f8f8f;
+
+  /* Type */
+  --kv-display: "Saira Extra Condensed", "Oswald", "Arial Narrow", sans-serif;
+  --kv-body: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --kv-script: "Caveat", "Segoe Script", cursive;
+
+  /* Rhythm */
+  --kv-display-leading: 0.84;
+
+  background: var(--kv-black);
+  color: var(--kv-offwhite);
+  font-family: var(--kv-body);
+  min-height: 100svh;
+}
+
+/* Film grain, applied as an overlay on any surface that opts in. */
+[data-krevon="v2"] .kv-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+[data-krevon="v2"] .kv-display {
+  font-family: var(--kv-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: var(--kv-display-leading);
+  letter-spacing: -0.01em;
+}
+
+[data-krevon="v2"] .kv-label {
+  font-family: var(--kv-body);
+  font-size: 0.8125rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--kv-grey-dim);
+}
+
+[data-krevon="v2"] .kv-aside {
+  font-family: var(--kv-script);
+  color: var(--kv-green);
+  transform: rotate(-3deg);
+  display: inline-block;
+}
